@@ -1,5 +1,11 @@
 [
   {
+    "timestamp": "2026-11-29T13:57:00+08:00",
+    "iteration": 108,
+    "build": "1.4.108",
+    "status": "verified"
+  },
+  {
     "timestamp": "2026-11-29T11:38:00+08:00",
     "iteration": 107,
     "build": "1.4.107",
@@ -577,11 +583,6 @@
   {
     "timestamp": "2026-10-12T10:06:00+08:00",
     "desc": "test(gpa): add edge case tests for zero-credit courses",
-    "verified": true
-  },
-  {
-    "timestamp": "2026-10-12T09:49:00+08:00",
-    "desc": "refactor(schedule): extract weekly timetable grid helper",
     "verified": true
   }
 ]
