@@ -1,5 +1,11 @@
 [
   {
+    "timestamp": "2026-11-29T11:38:00+08:00",
+    "iteration": 107,
+    "build": "1.4.107",
+    "status": "verified"
+  },
+  {
     "timestamp": "2026-11-29T10:19:00+08:00",
     "iteration": 106,
     "build": "1.4.106",
@@ -576,11 +582,6 @@
   {
     "timestamp": "2026-10-12T09:49:00+08:00",
     "desc": "refactor(schedule): extract weekly timetable grid helper",
-    "verified": true
-  },
-  {
-    "timestamp": "2026-10-11T18:48:00+08:00",
-    "desc": "feat(gpa): add cumulative credit unit validation",
     "verified": true
   }
 ]
