@@ -1,5 +1,11 @@
 [
   {
+    "timestamp": "2026-11-29T16:35:00+08:00",
+    "iteration": 110,
+    "build": "1.4.110",
+    "status": "verified"
+  },
+  {
     "timestamp": "2026-11-29T14:16:00+08:00",
     "iteration": 109,
     "build": "1.4.109",
@@ -579,11 +585,6 @@
   {
     "timestamp": "2026-10-12T13:40:00+08:00",
     "desc": "feat(tasks): add due-date sorting for upcoming assignments",
-    "verified": true
-  },
-  {
-    "timestamp": "2026-10-12T11:23:00+08:00",
-    "desc": "docs(readme): update local development setup instructions",
     "verified": true
   }
 ]
