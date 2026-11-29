@@ -1,5 +1,11 @@
 [
   {
+    "timestamp": "2026-11-29T17:54:00+08:00",
+    "iteration": 111,
+    "build": "1.4.111",
+    "status": "verified"
+  },
+  {
     "timestamp": "2026-11-29T16:35:00+08:00",
     "iteration": 110,
     "build": "1.4.110",
@@ -580,11 +586,6 @@
   {
     "timestamp": "2026-10-12T14:57:00+08:00",
     "desc": "perf(render): memoize course list filtering",
-    "verified": true
-  },
-  {
-    "timestamp": "2026-10-12T13:40:00+08:00",
-    "desc": "feat(tasks): add due-date sorting for upcoming assignments",
     "verified": true
   }
 ]
