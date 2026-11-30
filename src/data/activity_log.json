@@ -1,5 +1,11 @@
 [
   {
+    "timestamp": "2026-11-30T18:13:00+08:00",
+    "iteration": 119,
+    "build": "1.4.119",
+    "status": "verified"
+  },
+  {
     "timestamp": "2026-11-30T17:54:00+08:00",
     "iteration": 118,
     "build": "1.4.118",
@@ -588,11 +594,6 @@
   {
     "timestamp": "2026-10-13T16:14:00+08:00",
     "desc": "feat(ui): add responsive sidebar navigation for student portal",
-    "verified": true
-  },
-  {
-    "timestamp": "2026-10-13T14:57:00+08:00",
-    "desc": "docs(changelog): document initial semester milestones",
     "verified": true
   }
 ]
