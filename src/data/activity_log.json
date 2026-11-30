@@ -1,5 +1,11 @@
 [
   {
+    "timestamp": "2026-11-30T16:35:00+08:00",
+    "iteration": 117,
+    "build": "1.4.117",
+    "status": "verified"
+  },
+  {
     "timestamp": "2026-11-30T14:16:00+08:00",
     "iteration": 116,
     "build": "1.4.116",
@@ -586,11 +592,6 @@
   {
     "timestamp": "2026-10-13T13:40:00+08:00",
     "desc": "test(tasks): verify assignment completion toggle state",
-    "verified": true
-  },
-  {
-    "timestamp": "2026-10-13T11:23:00+08:00",
-    "desc": "feat(flashcards): add keyboard shortcut for flipping cards",
     "verified": true
   }
 ]
