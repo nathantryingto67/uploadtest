@@ -1,5 +1,11 @@
 [
   {
+    "timestamp": "2026-11-30T14:16:00+08:00",
+    "iteration": 116,
+    "build": "1.4.116",
+    "status": "verified"
+  },
+  {
     "timestamp": "2026-11-30T13:57:00+08:00",
     "iteration": 115,
     "build": "1.4.115",
@@ -585,11 +591,6 @@
   {
     "timestamp": "2026-10-13T11:23:00+08:00",
     "desc": "feat(flashcards): add keyboard shortcut for flipping cards",
-    "verified": true
-  },
-  {
-    "timestamp": "2026-10-13T10:06:00+08:00",
-    "desc": "refactor(components): simplify modal backdrop click handling",
     "verified": true
   }
 ]
