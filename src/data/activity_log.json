@@ -1,5 +1,11 @@
 [
   {
+    "timestamp": "2026-11-30T11:38:00+08:00",
+    "iteration": 114,
+    "build": "1.4.114",
+    "status": "verified"
+  },
+  {
     "timestamp": "2026-11-30T10:19:00+08:00",
     "iteration": 113,
     "build": "1.4.113",
@@ -583,11 +589,6 @@
   {
     "timestamp": "2026-10-13T09:49:00+08:00",
     "desc": "feat(pomodoro): add short break 5-minute preset",
-    "verified": true
-  },
-  {
-    "timestamp": "2026-10-12T17:31:00+08:00",
-    "desc": "style(buttons): standardize primary action button padding",
     "verified": true
   }
 ]
