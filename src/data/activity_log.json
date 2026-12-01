@@ -1,5 +1,11 @@
 [
   {
+    "timestamp": "2026-12-01T11:38:00+08:00",
+    "iteration": 122,
+    "build": "1.4.122",
+    "status": "verified"
+  },
+  {
     "timestamp": "2026-12-01T10:19:00+08:00",
     "iteration": 121,
     "build": "1.4.121",
@@ -592,10 +598,5 @@
     "iteration": 23,
     "build": "1.4.23",
     "status": "verified"
-  },
-  {
-    "timestamp": "2026-10-13T18:48:00+08:00",
-    "desc": "feat(gpa): add cumulative credit unit validation",
-    "verified": true
   }
 ]
