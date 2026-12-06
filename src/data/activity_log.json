@@ -1,5 +1,11 @@
 [
   {
+    "timestamp": "2026-12-06T13:12:01.821Z",
+    "iteration": 163,
+    "build": "1.4.163",
+    "status": "verified"
+  },
+  {
     "timestamp": "2026-12-06T12:27:36.717Z",
     "iteration": 162,
     "build": "1.4.162",
@@ -591,12 +597,6 @@
     "timestamp": "2026-11-23T10:19:00+08:00",
     "iteration": 64,
     "build": "1.4.64",
-    "status": "verified"
-  },
-  {
-    "timestamp": "2026-11-23T09:00:00+08:00",
-    "iteration": 63,
-    "build": "1.4.63",
     "status": "verified"
   }
 ]
